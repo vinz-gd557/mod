@@ -1,0 +1,13 @@
+{
+    "geode": "5.7.1",
+    "version": "v1.0.0",
+    "id": "com.devuser.modmenu",
+    "name": "Mod Menu",
+    "developer": "devuser",
+    "description": "Floating mod menu with NoClip, Speedhack, Cosmetic placeholder tab and a full Bot Replay (record/playback/save/load) system.",
+    "gd": {
+        "android": "2.2081"
+    },
+    "tags": ["utility", "cheat", "bot"],
+    "dependencies": []
+}
